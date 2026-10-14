@@ -49,7 +49,7 @@ The two repositories share one portfolio identity and documentation: the profile
 ## `03 / DESIGN & EXPERIENCE`
 
 - **Neon terminal identity:** dark surfaces with cyan/violet signal colors.
-- **Particle portrait:** animated dot texture over the GitHub profile photo, with the RZ mark integrated into the visual.
+- **Particle portrait:** the GitHub photo is reconstructed entirely from an animated lavender point cloud; the original raster photo is never rendered, with the RZ mark integrated into the visual.
 - **Live project previews:** screenshot thumbnails tinted and softened to preserve the visual theme.
 - **Live GitHub projects:** latest public repositories with language, stars and recent update dates, cached server-side for one hour.
 - **Featured media:** curated YouTube video thumbnails remain visible without API credentials; the feed upgrades to recent uploads when `YOUTUBE_API_KEY` is configured. A lazy Spotify artist embed uses the current artist URL.

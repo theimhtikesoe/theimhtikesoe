@@ -1,6 +1,15 @@
 <div align="center">
+  <a href="https://github.com/theimhtikesoe"><img src="https://avatars.githubusercontent.com/u/45345632?v=4&amp;size=512" width="144" height="144" alt="Theim Htike Soe's GitHub profile photo" /></a>
+  <br />
+  <strong>THEIM HTIKE SOE · RHYZOE</strong><br />
+  <sub>FRONTEND DEVELOPER × MUSICAL ARTIST</sub><br /><br />
   <img src="./assets/rz-terminal.svg" width="100%" alt="Rhyzoe terminal profile: Theim Htike Soe, frontend developer and musical artist" />
   <br />
+  <img src="https://img.shields.io/badge/TS-TYPESCRIPT-3178C6?style=for-the-badge" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JS-JAVASCRIPT-F7DF1E?style=for-the-badge" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-LARAVEL-777BB4?style=for-the-badge" alt="PHP and Laravel" />
+  <img src="https://img.shields.io/badge/PY-AUTOMATION-8B5CF6?style=for-the-badge" alt="Python and automation" />
+  <br /><br />
   <a href="https://rhyzoe-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-00D4FF?style=for-the-badge&logo=vercel&logoColor=07101B" alt="Open portfolio" /></a>
   <a href="https://github.com/theimhtikesoe"><img src="https://img.shields.io/badge/GITHUB-THEIMHTIKESOE-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://open.spotify.com/artist/6nyd1OiXag3LVVhASA1HQ9"><img src="https://img.shields.io/badge/SOUND-RHYZOE-00D4FF?style=for-the-badge&logo=spotify&logoColor=07101B" alt="Listen to Rhyzoe" /></a>

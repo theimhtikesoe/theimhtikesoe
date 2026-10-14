@@ -1,59 +1,65 @@
-# 👑 Rhyzoe (Theim Htike Soe)
-### ⚡ Frontend Engineer | Web3 Enthusiast | Developer × Artist
-
-> “Tech is my weapon. Music is my soul. Building the decentralized future with a lyrical flow.”
-
----
-
-## 🛠️ About Me
-I’m a **Frontend Developer** and **Musical Artist** based in Bangkok, bridging the gap between clean code and creative expression. From building efficient POS systems to crafting Web3 interfaces, I focus on scalable, user-centric digital products.
-
-* 🌐 **Web3 Focus:** Passionate about Liquid Staking (LST), Restaking (LRT), and DeFi accessibility.
-* 💻 **Development:** Proficient in React, TypeScript, and Laravel. Building automation with AI & n8n.
-* 🎙️ **Creative:** Founder of **လက်ျာ (LatYar)** and **Zayat Vibes**. Burmese-English drill artist.
-* 🌱 **Currently:** Scaling decentralized brand infrastructures and mastering Web3 frontend architectures.
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:7C3AED,100:22D3EE&height=190&section=header&text=Rhyzoe&fontSize=58&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Artist%20%E2%80%A2%20Builder&descSize=18&descAlignY=58" width="100%" alt="Rhyzoe — Developer, Artist, Builder" />
+  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=Building+useful+digital+products;Code+meets+music+and+creative+direction;Frontend+%7C+Automation+%7C+Web3" alt="Building useful digital products; Code meets music and creative direction; Frontend, Automation, Web3" /></a>
+  <br />
+  <a href="https://rhyzoe-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio" /></a>
+  <a href="https://github.com/theimhtikesoe"><img src="https://img.shields.io/badge/GitHub-theimhtikesoe-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://open.spotify.com/artist/6nyd1OiXag3LVVhASA1HQ9"><img src="https://img.shields.io/badge/Spotify-Rhyzoe-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen on Spotify" /></a>
+</div>
 
 ---
 
-## 🔧 Tech Stack & Ecosystems
-### Frontend & Web3
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## About
 
-### Backend & Automation
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![n8n](https://img.shields.io/badge/-n8n-FF6D5A?style=flat-square&logo=n8n&logoColor=white)
+Hey, I’m **Theim Htike Soe**, also known as **Rhyzoe** — a Bangkok-based frontend developer and musical artist. I bring technology and creative expression together to build thoughtful, user-focused digital products, from business tools to brand experiences.
 
----
+- **Building:** Frontend experiences, business systems, and workflow automation
+- **Exploring:** Web3, DeFi accessibility, and AI-assisted workflows
+- **Creating:** Music and digital brands, including **LatYar** and **Zayat Vibes**
+- **Approach:** Practical systems with a distinct creative point of view
 
-## 🚀 Featured Projects
-* 💎 **[LatYar (လက်ျာ)](https://latyar.vercel.app)** - Digital Brand & Creative Ecosystem.
-* 📊 **[Daily POS Closing](https://daily-pos-closing-report-system.vercel.app)** - High-precision financial reporting tool.
-* 🍃 **[Best Buds Reporting](https://bestbudsth.vercel.app)** - Retail management & internal automation.
-* 🔗 **[Portfolio](https://rhyzoe-portfolio.vercel.app)** - Showcase of all tech & creative work.
+> “Tech is my weapon. Music is my soul.”
 
----
+## Tech Stack
 
-## 📈 GitHub Insights
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=theimhtikesoe&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theimhtikesoe&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,php,laravel,mysql,html,css,js,git,github" alt="React, Next.js, TypeScript, Tailwind CSS, PHP, Laravel, MySQL, HTML, CSS, JavaScript, Git, GitHub" />
+</div>
 
+**Automation & ecosystems:** n8n · Web3 · AI-assisted workflows
 
----
+## Featured Projects
 
-## 📬 Let's Connect
-- **Email:** hlah3894@gmail.com  
+| Project | What it is |
+| :--- | :--- |
+| [**Rhyzoe Portfolio**](https://rhyzoe-portfolio.vercel.app) | A home for my development and creative work. |
+| [**LatYar (လက်ျာ)**](https://latyar.vercel.app) | Creative digital solutions and brand ecosystem. |
+| [**Daily POS Closing Report**](https://daily-pos-closing-report-system.vercel.app) | A system for managing and automating daily POS closing reports. |
+| [**Best Buds TH**](https://bestbudsth.vercel.app) | Digital platform for a modern lifestyle brand. |
+| [**Thai Lottery Live**](https://thai-lottery-live.vercel.app) | Live lottery results and tracking application. |
+| [**New Life 6 Miles**](https://newlife6miles.vercel.app) | Business management and distribution tracking. |
+| [**The Lobby Bar and Bed**](https://the-lobby-menu.vercel.app) | Interactive digital menu for hospitality. |
+
+## GitHub Activity
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=theimhtikesoe&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=7C3AED&text_color=94A3B8&bg_color=0D1117" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theimhtikesoe&layout=compact&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0D1117" alt="Top languages" />
+  <br />
+  <img width="98%" src="https://github-readme-streak-stats-eight.vercel.app/?user=theimhtikesoe&hide_border=true&background=0D1117&stroke=7C3AED&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak" />
+  <br />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=theimhtikesoe&bg_color=0D1117&color=94A3B8&line=7C3AED&point=22D3EE&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</div>
+
+## Connect
+
+- **Email:** [hlah3894@gmail.com](mailto:hlah3894@gmail.com)
 - **LinkedIn:** [theimhtikesoe](https://linkedin.com/in/theimhtikesoe)
-- **Spotify:** [Rhyzoe](https://open.spotify.com/artist/6nyd1OiXag3LVVhASA1HQ9)  
-- **YouTube:** [Zayat Vibes](https://youtube.com/@zayatvibes?si=O8MOSZ3Q9UdZ9FEd)  
+- **Spotify:** [Rhyzoe](https://open.spotify.com/artist/6nyd1OiXag3LVVhASA1HQ9)
+- **YouTube:** [Zayat Vibes](https://youtube.com/@zayatvibes)
 
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=theimhtikesoe&color=blueviolet" alt="Profile Views" />
-</p>
+<div align="center">
+  <sub>Build with purpose. Create with soul.</sub>
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:7C3AED,100:22D3EE&height=100&section=footer" width="100%" alt="" />
+</div>

@@ -52,7 +52,7 @@ The two repositories share one portfolio identity and documentation: the profile
 - **Particle portrait:** animated dot texture over the GitHub profile photo, with the RZ mark integrated into the visual.
 - **Live project previews:** screenshot thumbnails tinted and softened to preserve the visual theme.
 - **Live GitHub projects:** latest public repositories with language, stars and recent update dates, cached server-side for one hour.
-- **Latest channel videos:** server-cached, theme-tinted thumbnails from YouTube; the optional section appears when `YOUTUBE_API_KEY` is configured.
+- **Featured media:** curated YouTube video thumbnails remain visible without API credentials; the feed upgrades to recent uploads when `YOUTUBE_API_KEY` is configured. A lazy Spotify artist embed uses the current artist URL.
 - **Bilingual:** English and Myanmar, with the selected language remembered in the browser.
 - **Responsive & accessible:** mobile layouts and reduced-motion support.
 - **Fresh by default:** network-first page loading, versioned service-worker cache and revalidation headers.
@@ -93,7 +93,7 @@ The two repositories share one portfolio identity and documentation: the profile
   <a href="https://linkedin.com/in/theimhtikesoe"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hlah3894@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-00D4FF?style=for-the-badge&logo=gmail&logoColor=07101B" alt="Email" /></a>
   <a href="https://youtube.com/@zayatvibes"><img src="https://img.shields.io/badge/YOUTUBE-ZAYAT_VIBES-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="Zayat Vibes on YouTube" /></a>
-  <a href="https://open.spotify.com/artist/6nyd1OiXag3LVVhASA1HQ9"><img src="https://img.shields.io/badge/SPOTIFY-RHYZOE-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Rhyzoe on Spotify" /></a>
+  <a href="https://open.spotify.com/artist/4vohWcf64ofk7YIOlV00Y8"><img src="https://img.shields.io/badge/SPOTIFY-RHYZOE-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Rhyzoe on Spotify" /></a>
 </div>
 
 <div align="center"><sub><code>BUILD WITH PURPOSE · CREATE WITH SOUL</code></sub></div>

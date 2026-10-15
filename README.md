@@ -1,7 +1,7 @@
 <div align="center">
-  <a href="https://rhyzoe-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/theimhtikesoe/theimhtikesoe/main/assets/rz-terminal.svg" width="100%" alt="Rhyzoe — Theim Htike Soe, developer and musical artist" /></a>
+  <a href="https://www.rz99systems.com"><img src="https://raw.githubusercontent.com/theimhtikesoe/theimhtikesoe/main/assets/rz-terminal.svg" width="100%" alt="Rhyzoe — Theim Htike Soe, developer and musical artist" /></a>
   <br />
-  <a href="https://rhyzoe-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-00D4FF?style=for-the-badge&logo=vercel&logoColor=07101B" alt="Open live portfolio" /></a>
+  <a href="https://www.rz99systems.com"><img src="https://img.shields.io/badge/RZ99_SYSTEMS-SERVICES-00D4FF?style=for-the-badge&logo=vercel&logoColor=07101B" alt="RZ99 Systems services" /></a>
   <a href="https://github.com/theimhtikesoe/Rhyzoe-Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-REPOSITORY-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source repository" /></a>
   <a href="https://github.com/theimhtikesoe"><img src="https://img.shields.io/badge/GITHUB-THEIMHTIKESOE-243149?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </div>
@@ -9,91 +9,48 @@
 ```text
 ┌─ RHYZOE / RZ99 SYSTEMS ─────────────────────────────────────────────────────┐
 │  IDENTITY   Theim Htike Soe · Rhyzoe                                      │
-│  PRACTICE   Frontend development × music × creative direction              │
-│  BASE       Bangkok · Building worldwide                                   │
-│  TOOLCHAIN  React · TypeScript · PHP · Laravel · MySQL · n8n                │
-│  FOCUS      Digital products · Automation · Web3 · Music                   │
+│  PRACTICE   Product systems × automation × music × creative direction       │
+│  BASE       Bangkok · Myanmar roots · Building worldwide                   │
+│  TOOLCHAIN  React · TypeScript · Node · Python · PHP · Laravel · SQL        │
+│  FOCUS      Business systems · AI workflows · brand experiences · music     │
 │  LANGUAGE   English / Myanmar                                              │
-└───────────────────────────────────────────────────────────────────────────┘
+└─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 # Theim Htike Soe · Rhyzoe
 
-I’m **Theim Htike Soe**, also known as **Rhyzoe** — a Bangkok-based frontend developer and musical artist. I bring technology and creative direction together to build useful digital products, business systems and distinctive brand experiences.
+I’m **Theim Htike Soe**, also known as **Rhyzoe** — a Bangkok-based developer, product builder, automation engineer, and musical artist. I turn real-world business problems and creative ideas into usable digital systems, automation workflows, and distinctive experiences.
 
 > *Tech is my weapon. Music is my soul.*
 
-## `01 / THE PORTFOLIO`
+## What I can build
 
-The two repositories share one portfolio identity and documentation: the profile repo presents this overview, while **Rhyzoe-Portfolio** contains the production website and its implementation.
-
-| Destination | Purpose |
-| :--- | :--- |
-| [**RZ99 Systems**](https://www.rz99systems.com) | Primary custom domain |
-| [**Rhyzoe Portfolio**](https://rhyzoe-portfolio.vercel.app) | Vercel domain |
-| [**Portfolio source**](https://github.com/theimhtikesoe/Rhyzoe-Portfolio) | Website code, PWA and deployment configuration |
-| [**GitHub profile**](https://github.com/theimhtikesoe) | Profile, contribution activity and public projects |
-
-## `02 / SELECTED BUILDS`
-
-| System | Description | State |
+| Service | Who it helps | Outcome |
 | :--- | :--- | :--- |
-| [**LatYar (လက်ျာ)**](https://latyar.vercel.app) | Creative digital solutions and brand ecosystem. | `LIVE` |
-| [**Daily POS Closing Report**](https://daily-pos-closing-report-system.vercel.app) | Daily POS closing report management and automation. | `LIVE` |
-| [**Best Buds TH**](https://bestbudsth.vercel.app) | Digital platform for a modern lifestyle brand in Thailand. | `LIVE` |
-| [**Thai Lottery Live**](https://thai-lottery-live.vercel.app) | Live Thai lottery results and tracking. | `LIVE` |
-| [**New Life 6 Miles**](https://newlife6miles.vercel.app) | Business management and distribution tracking. | `LIVE` |
-| [**The Lobby Bar and Bed**](https://the-lobby-menu.vercel.app) | Interactive hospitality menu. | `LIVE` |
-| [**ASCII Video Studio**](https://ascii-video-studio-kohl.vercel.app) | Browser-based ASCII video creation and export. | `LIVE` |
+| **Business Systems & POS** | Retail, restaurants, bars, distributors | POS, ledger, inventory, balance, closing, and management workflows in one system |
+| **Automation & Telegram Workflows** | Online sellers, subscription services, communities | Orders, approvals, payment review, notifications, and reports with less repetition |
+| **Web Products & Dashboards** | Startups, SMEs, internal teams | Responsive customer products, dashboards, APIs, and deployment-ready interfaces |
+| **Creative Technology** | Artists, creators, media teams, brands | Music, video, print, lyrics, visualizer, and AI-assisted creative tools |
+| **AI & Emerging Systems** | Product teams and experimenters | Assistant concepts, creative orchestration, local-device AI, and Web3 prototypes |
+| **Brand & Digital Experiences** | People with a point of view | Portfolios, QR menus, bilingual sites, campaigns, and cultural digital products |
 
-## `03 / DESIGN & EXPERIENCE`
+## What the repositories reveal
 
-- **Neon terminal identity:** dark surfaces with cyan/violet signal colors.
-- **Particle portrait:** the GitHub photo is reconstructed entirely from an animated lavender point cloud; the original raster photo is never rendered, with the RZ mark integrated into the visual.
-- **Live project previews:** screenshot thumbnails tinted and softened to preserve the visual theme.
-- **Live GitHub projects:** latest public repositories with language, stars and recent update dates, cached server-side for one hour.
-- **Featured media:** curated YouTube video thumbnails remain visible without API credentials; the feed upgrades to recent uploads when `YOUTUBE_API_KEY` is configured. A lazy Spotify artist embed uses the current artist URL.
-- **Bilingual:** English and Myanmar, with the selected language remembered in the browser.
-- **Responsive & accessible:** mobile layouts and reduced-motion support.
-- **Fresh by default:** network-first page loading, versioned service-worker cache and revalidation headers.
+The repository collection contains **72 projects** spanning business operations, POS and reporting, Telegram bots, AI assistants, creative media tools, Web3 concepts, mobile/device integrations, hardware control, music, lyrics, and brand experiences. The common thread is practical execution: taking an idea from interface to data flow, automation, and a usable product shape.
 
-## `04 / TOOLCHAIN`
+Representative work includes [New Life Ledger](https://github.com/theimhtikesoe/New-Life-Ledger), [Daily POS Reports](https://github.com/theimhtikesoe/Daily-Reports), [Ledger2wo](https://github.com/theimhtikesoe/Ledger2wo), [Shwe VIP Bot](https://github.com/theimhtikesoe/shwe-vip-bot), [AI Muse Council](https://github.com/theimhtikesoe/ai-muse-council), [ASCII Video Studio](https://github.com/theimhtikesoe/ascii-video-studio), [A4 Card Print Studio](https://github.com/theimhtikesoe/a4-card-print-studio), [My Bluey Assistant](https://github.com/theimhtikesoe/my-bluey-assistant), and the [ESP32 Bipedal Dinosaur Robot](https://github.com/theimhtikesoe/esp32-bipedal-dinosaur-robot).
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,php,laravel,mysql,html,css,js,git,github" alt="React, Next.js, TypeScript, Tailwind CSS, PHP, Laravel, MySQL, HTML, CSS, JavaScript, Git and GitHub" />
-</div>
+## Core stack
 
-**Automation & ecosystems** · n8n · Web3 · AI-assisted workflows
+React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind, Vite, Node.js, Express, Python, PHP, Laravel, Java/Jakarta Servlet, PostgreSQL, MySQL, Prisma, Supabase, Drizzle, Telegram APIs, PWA/service workers, Swift, ESP32, and API/webhook integrations.
 
-## `05 / IMPLEMENTATION`
+## Main links
 
-- **Core:** HTML5, CSS3 and Vanilla JavaScript
-- **Motion:** local canvas particles, AOS scroll reveals and reduced-motion support
-- **Typography:** Manrope, IBM Plex Mono, DM Serif Display and Noto Sans Myanmar
-- **Contact:** Vercel Serverless Function + Resend
-- **GitHub feed:** Vercel Serverless Function fetching only public repositories with one-hour edge caching.
-- **Hosting:** Vercel
-
-> For contact-form delivery, configure `RESEND_API_KEY` and `CONTACT_EMAIL` in the Vercel Production environment.
-
-## `06 / GITHUB SIGNAL`
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=theimhtikesoe&show_icons=true&hide_border=true&title_color=00D4FF&icon_color=A855F7&text_color=C8D2E2&bg_color=090D17" alt="GitHub profile statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theimhtikesoe&layout=compact&hide_border=true&title_color=00D4FF&text_color=C8D2E2&bg_color=090D17" alt="Most used programming languages" />
-  <br />
-  <img width="98%" src="https://github-readme-streak-stats-eight.vercel.app/?user=theimhtikesoe&hide_border=true&background=090D17&stroke=29364A&ring=A855F7&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=9AA9C0&currStreakNum=EAF6FF&sideNums=EAF6FF&dates=71819A" alt="GitHub contribution streak" />
-  <br />
-  <img src="https://ghchart.rshah.org/00D4FF/theimhtikesoe" width="98%" alt="GitHub contribution calendar" />
-</div>
-
-## `07 / CONNECT`
-
-<div align="center">
-  <a href="https://linkedin.com/in/theimhtikesoe"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hlah3894@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-00D4FF?style=for-the-badge&logo=gmail&logoColor=07101B" alt="Email" /></a>
-  <a href="https://youtube.com/@zayatvibes"><img src="https://img.shields.io/badge/YOUTUBE-ZAYAT_VIBES-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="Zayat Vibes on YouTube" /></a>
-  <a href="https://open.spotify.com/artist/4vohWcf64ofk7YIOlV00Y8"><img src="https://img.shields.io/badge/SPOTIFY-RHYZOE-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Rhyzoe on Spotify" /></a>
-</div>
+- **Services and current portfolio:** [rz99systems.com](https://www.rz99systems.com)
+- **Portfolio source:** [Rhyzoe-Portfolio](https://github.com/theimhtikesoe/Rhyzoe-Portfolio)
+- **GitHub:** [github.com/theimhtikesoe](https://github.com/theimhtikesoe)
+- **YouTube:** [Rhyzoe In Burma](https://www.youtube.com/@RhyzoeInBurma) · [Zayat Vibes](https://www.youtube.com/@ZayatVibes)
+- **Music:** [Spotify](https://open.spotify.com/artist/4vohWcf64ofk7YIOlV00Y8)
+- **Contact:** [hlah3894@gmail.com](mailto:hlah3894@gmail.com)
 
 <div align="center"><sub><code>BUILD WITH PURPOSE · CREATE WITH SOUL</code></sub></div>

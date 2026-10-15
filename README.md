@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://www.rz99systems.com"><img src="https://raw.githubusercontent.com/theimhtikesoe/theimhtikesoe/main/assets/rz-terminal.svg" width="100%" alt="Rhyzoe — Theim Htike Soe, developer and musical artist" /></a>
+  <a href="https://www.rz99systems.com"><img src="./assets/rz-terminal.svg" width="100%" alt="Rhyzoe — Theim Htike Soe, developer and musical artist" /></a>
   <br />
   <a href="https://www.rz99systems.com"><img src="https://img.shields.io/badge/RZ99_SYSTEMS-SERVICES-00D4FF?style=for-the-badge&logo=vercel&logoColor=07101B" alt="RZ99 Systems services" /></a>
   <a href="https://github.com/theimhtikesoe/Rhyzoe-Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-REPOSITORY-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source repository" /></a>
